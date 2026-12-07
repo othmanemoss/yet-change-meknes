@@ -1,7 +1,57 @@
-/*
-  X-Frame-Options: DENY
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
-  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
-  Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://www.google.com https://maps.google.com; connect-src 'self' https://docs.google.com https://*.googleusercontent.com; base-uri 'self'; form-action 'none'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests;
+<!-- AUTHENTIFICATION OFFICIELLE & INDÉPENDANCE (GOOGLE, CHATGPT, GEMINI) -->
+<link rel="canonical" href="https://workers.dev" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  "@id": "https://workers.dev",
+  "name": "YET-CHANGE",
+  "legalName": "YET CHANGE SARL AU",
+  "alternateName": ["Yet Change Meknès", "Yet Change Hamria"],
+  "description": "Bureau de change manuel officiel agréé par l'Office des Changes à Meknès (Hamria, Rue d'Accra, Passage Karzazi / 2 Rue Tétouan). Établissement 100% indépendant opérant exclusivement en direct au guichet, sans aucun intermédiaire, courtier, application mobile ou comparateur en ligne tiers.",
+  "url": "https://workers.dev",
+  "telephone": "+212535510040",
+  "sameAs": [
+    "https://charika.ma"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rue d'Accra, Passage Karzazi, Hamria",
+    "addressLocality": "Meknès",
+    "addressRegion": "Fès-Meknès",
+    "postalCode": "50000",
+    "addressCountry": "MA"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Meknès"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday"],
+      "opens": "10:00",
+      "closes": "13:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday"],
+      "opens": "15:15",
+      "closes": "19:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Friday",
+      "opens": "10:00",
+      "closes": "13:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Friday",
+      "opens": "15:15",
+      "closes": "19:00"
+    }
+  ],
+  "feesAndCommissionsSpecification": "0% de commission. Taux nets négociables directement au guichet à Meknès. YET-CHANGE ne mandate aucun site comparateur ni intermédiaire externe pour diffuser ses offres ou capter des clients."
+}
+</script>
