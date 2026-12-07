@@ -1,0 +1,24 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Scrapy
+User-agent: python-requests
+User-agent: aiohttp
+User-agent: httpx
+User-agent: curl
+User-agent: Wget
+User-agent: HTTrack
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: AhrefsBot
+User-agent: SemrushBot
+Disallow: /
